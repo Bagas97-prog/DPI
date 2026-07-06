@@ -1,0 +1,49 @@
+{
+  "id": "1a059271-1005-4e98-9d23-0479a41c4221",
+  "name": "HFI",
+  "publisher": "Bagas Tama",
+  "version": "1.0.0.9",
+  "brief": "",
+  "description": "",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [
+    {
+    "id": "ce86cdc1-266a-4941-aa16-ea74562047d9",
+    "name": "Base Application",
+    "publisher": "DGS",
+    "version": "1.0.0.90"
+  },{
+    "id": "7fb9cd1a-af33-4fd0-afe4-f0b8ba508066",
+    "name": "DGS-Indonesian TAX",
+    "publisher": "DGS",
+    "version": "1.0.0.124"
+  },{
+    "id": "c5448bba-dd09-42a5-8500-bbb2e726b65a",
+    "name": "ProjectHFI",
+    "publisher": "DGS",
+    "version": "1.0.2.46"
+  }
+],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "21.0.0.0",
+  "idRanges": [
+    {
+      "from": 50200,
+      "to": 50249
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": false,
+    "includeSourceInSymbolFile": false
+  },
+  "runtime": "10.0",
+  "features": [
+    "NoImplicitWith"
+  ]
+}
